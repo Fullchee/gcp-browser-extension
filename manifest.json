@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Google Passkey Auto-Continue",
+  "version": "1.0.0",
+  "description": "Clicks Continue on the Google sign-in passkey prompt, such as the one gcloud auth login opens.",
+  "content_scripts": [
+    {
+      "matches": ["https://accounts.google.com/v3/signin/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
