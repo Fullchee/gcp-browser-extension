@@ -7,6 +7,14 @@ The extension clicks only the `Continue` button. You approve the passkey dialog 
 
 ## Install
 
+Run the setup wizard in a terminal. It opens `chrome://extensions` and walks you through each step.
+
+```sh
+./scripts/setup.sh
+```
+
+To install by hand, do these steps:
+
 1. Open `chrome://extensions`.
 2. Turn on Developer mode.
 3. Click Load unpacked.
