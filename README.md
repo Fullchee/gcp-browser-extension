@@ -1,9 +1,10 @@
 # Google Passkey Auto-Continue
 
-A Chrome extension that speeds up the Google sign-in that `gcloud auth login` opens. It does two steps:
+A Chrome extension that speeds up the Google sign-in that `gcloud auth login` opens. It does three steps:
 
 1. On the account chooser, it clicks your `@citylitics.com` account. It does this only for the gcloud CLI sign-in.
 2. On the passkey prompt (`accounts.google.com/v3/signin/challenge/pk/presend`), it clicks `Continue`.
+3. On the consent page (`accounts.google.com/signin/oauth/v3/consent`), it clicks `Allow`. It does this only for the gcloud CLI sign-in.
 
 The extension clicks only the `Continue` button. You approve the passkey dialog (Touch ID or a security key) yourself.
 
@@ -26,6 +27,7 @@ To install by hand, do these steps:
 
 - The extension finds the button by its English label, `Continue`.
 - The extension finds the account by the `data-identifier` attribute on the account chooser.
+- The extension finds `Allow` by the `submit_approve_access` id on the consent page.
 - The extension clicks one time per visit. If you cancel the passkey dialog, click `Continue` yourself.
 
 ## Icon

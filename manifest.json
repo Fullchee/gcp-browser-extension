@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Google Passkey Auto-Continue",
-  "version": "1.0.0",
-  "description": "Picks the Citylitics account and clicks Continue on the passkey prompt in the gcloud auth login sign-in.",
+  "version": "1.1.0",
+  "description": "Picks the Citylitics account, clicks Continue on the passkey prompt and clicks Allow on the consent page in the gcloud auth login sign-in.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -11,7 +11,10 @@
   },
   "content_scripts": [
     {
-      "matches": ["https://accounts.google.com/v3/signin/*"],
+      "matches": [
+        "https://accounts.google.com/v3/signin/*",
+        "https://accounts.google.com/signin/oauth/v3/consent*"
+      ],
       "js": ["content.js"],
       "run_at": "document_idle"
     }
