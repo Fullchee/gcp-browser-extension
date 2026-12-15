@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Google Passkey Auto-Continue",
   "version": "1.0.0",
-  "description": "Clicks Continue on the Google sign-in passkey prompt, such as the one gcloud auth login opens.",
+  "description": "Picks the Citylitics account and clicks Continue on the passkey prompt in the gcloud auth login sign-in.",
   "content_scripts": [
     {
       "matches": ["https://accounts.google.com/v3/signin/*"],
