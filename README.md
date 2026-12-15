@@ -27,3 +27,11 @@ To install by hand, do these steps:
 - The extension finds the button by its English label, `Continue`.
 - The extension finds the account by the `data-identifier` attribute on the account chooser.
 - The extension clicks one time per visit. If you cancel the passkey dialog, click `Continue` yourself.
+
+## Icon
+
+The source file is `icons/icon.svg`. If you change it, run this command to make the PNG files again:
+
+```sh
+for s in 16 32 48 128; do rsvg-convert -w $s -h $s icons/icon.svg -o icons/icon$s.png; done
+```
