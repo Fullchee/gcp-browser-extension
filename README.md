@@ -7,7 +7,7 @@ The extension clicks only the `Continue` button. You approve the passkey dialog 
 
 ## Install
 
-Run the setup wizard in a terminal. It opens `chrome://extensions` and walks you through each step.
+Run the setup wizard in a terminal. It copies this folder path to your clipboard, opens `chrome://extensions`, and lists the clicks.
 
 ```sh
 ./scripts/setup.sh
