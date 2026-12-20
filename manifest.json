@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Google Passkey Auto-Continue",
-  "version": "1.1.0",
-  "description": "Picks the Citylitics account, clicks Continue on the passkey prompt and clicks Allow on the consent page in the gcloud auth login sign-in.",
+  "version": "1.2.0",
+  "description": "Speeds up the gcloud auth login sign-in and opens Google Cloud Build details from WatrHub GitHub checks.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
@@ -16,6 +16,11 @@
         "https://accounts.google.com/signin/oauth/v3/consent*"
       ],
       "js": ["content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://github.com/WatrHub/*"],
+      "js": ["cloud-build.js"],
       "run_at": "document_idle"
     }
   ]
