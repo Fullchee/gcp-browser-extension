@@ -9,7 +9,7 @@ function findCloudBuildLink() {
 }
 
 function openCloudBuild() {
-  if (!/^\/WatrHub\/[^/]+\/pull\/\d+\/checks$/.test(location.pathname)) return;
+  if (!/^\/WatrHub\/[^/]+\/(pull\/\d+\/checks|runs\/\d+)$/.test(location.pathname)) return;
 
   const link = findCloudBuildLink();
   if (!link) return;
