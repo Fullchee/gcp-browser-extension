@@ -1,13 +1,16 @@
 {
   "manifest_version": 3,
   "name": "Google Passkey Auto-Continue",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Speeds up the gcloud auth login sign-in and opens Google Cloud Build details from WatrHub GitHub checks.",
   "icons": {
     "16": "icons/icon16.png",
     "32": "icons/icon32.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
   },
   "content_scripts": [
     {
@@ -22,6 +25,11 @@
       "matches": ["https://github.com/WatrHub/*"],
       "js": ["cloud-build.js"],
       "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://docs.cloud.google.com/sdk/auth_success*"],
+      "js": ["auth-success.js"],
+      "run_at": "document_start"
     }
   ]
 }
